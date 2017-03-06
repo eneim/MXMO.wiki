@@ -4,9 +4,13 @@ Welcome to the MXMO wiki!
 
 MXMO is developed as the result from JINS MEME Hackathon @ Tokyo 2017/02
 
+![In Game Screenshot](https://github.com/eneim/MXMO/blob/master/art/device-2017-03-06-231731.png)
+
 Basic concepts and usage:
 
 - It is a 1 to 1 TicTacToe game, both non-Meme user and Meme user (require a Meme to play) can play.
+
+![Start Screen](https://github.com/eneim/MXMO/blob/master/art/device-2017-03-06-231322.png)
 
 - Start screen allows the following actions:
   - Clear cached Gyro sensor data (used to calibrate the Meme).
